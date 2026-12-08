@@ -79,7 +79,29 @@ The cities and towns this repository names — **15 cities**, **69 towns** and 9
 | San Isidro | town | 10.0171 | -84.0559 |
 | San Joaquín | town | 10.0029 | -84.1534 |
 | San Juan | town | 9.9617 | -84.0814 |
-
-The other 24 towns are in the same files, in name order within their part.
+| San Marcos | town | 9.6616 | -84.0210 |
+| San Mateo | town | 9.9363 | -84.5222 |
+| San Pablo | town | 9.6835 | -84.0409 |
+| San Pablo | town | 9.9073 | -84.4415 |
+| San Pablo | town | 9.9961 | -84.0971 |
+| San Pedro | town | 9.9323 | -84.0525 |
+| San Pedro | town | 10.0760 | -84.2446 |
+| San Rafael | town | 9.8698 | -83.9036 |
+| San Rafael | town | 10.0143 | -84.0995 |
+| San Rafael | town | 10.6706 | -84.8208 |
+| San Vicente | town | 9.9628 | -84.0480 |
+| San Vito | town | 8.8208 | -82.9704 |
+| Santa Ana | town | 9.9327 | -84.1821 |
+| Santa Bárbara | town | 10.0367 | -84.1594 |
+| Santa Cruz | town | 10.2614 | -85.5850 |
+| Santa Elena | town | 10.3165 | -84.8243 |
+| Santa María | town | 9.6535 | -83.9687 |
+| Santiago | town | 9.8470 | -84.3144 |
+| Santo Domingo | town | 9.9790 | -84.0911 |
+| Sarchí Norte | town | 10.0908 | -84.3469 |
+| Siquirres | town | 10.0980 | -83.5076 |
+| Tilarán | town | 10.4712 | -84.9676 |
+| Tres Ríos | town | 9.9080 | -83.9872 |
+| Zarcero | town | 10.1853 | -84.3907 |
 
 Every settlement this country has — down to the hamlets and the neighbourhoods — is in `cities/`, one row per place, the same `[id, lat, lon, name, kind]` shape as `places/`.
